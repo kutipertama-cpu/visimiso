@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visi Misi SILABKES</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f1cc21;
+      padding: 20px;
+      overflow-x: hidden;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 900px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .card {
+      background: #f7f7f7;
+      border-radius: 28px;
+      padding: 28px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+      animation: fadeUp 0.7s ease;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(15px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+
+    .icon-circle {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: #E7F6EC;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .title {
+      font-size: 34px;
+      font-weight: 800;
+      color: #24364B;
+      letter-spacing: 1px;
+    }
+
+    .visi-box {
+      background: #EEF7F1;
+      border-radius: 18px;
+      padding: 22px;
+      color: #2F5D48;
+      line-height: 1.8;
+      font-size: 21px;
+      font-style: italic;
+      font-weight: 600;
+    }
+
+    .misi-list {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .misi-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .number-box {
+      min-width: 34px;
+      height: 34px;
+      border-radius: 12px;
+      background: #E6F4EA;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #2E8B57;
+      font-weight: 800;
+      font-size: 16px;
+      margin-top: 2px;
+    }
+
+    .misi-text {
+      color: #444;
+      font-size: 20px;
+      line-height: 1.8;
+      font-weight: 700;
+    }
+
+    @media (max-width: 768px) {
+      body {
+        padding: 14px;
+      }
+
+      .card {
+        padding: 22px;
+        border-radius: 24px;
+      }
+
+      .icon-circle {
+        width: 52px;
+        height: 52px;
+      }
+
+      .title {
+        font-size: 24px;
+      }
+
+      .visi-box {
+        font-size: 16px;
+        padding: 18px;
+      }
+
+      .misi-text {
+        font-size: 16px;
+        line-height: 1.7;
+      }
+
+      .misi-list {
+        gap: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="card">
+
+      <div class="header">
+
+        <div class="icon-circle">
+          <svg width="28" height="28" fill="none" stroke="#2E8B57" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M12 5c-7 0-10 7-10 7s3 7 10 7 10-7 10-7-3-7-10-7z"/>
+            <circle cx="12" cy="12" r="3"/>
+          </svg>
+        </div>
+
+        <div class="title">VISI</div>
+      </div>
+
+      <div class="visi-box">
+        “Mewujudkan Pelayanan Laboratorium yang Berkualitas, Mandiri dan Berdaya Saing untuk Meningkatkan Derajat Kesehatan Masyarakat Buton.”
+      </div>
+
+    </div>
+
+    <div class="card">
+
+      <div class="header">
+
+        <div class="icon-circle">
+          <svg width="28" height="28" fill="none" stroke="#2E8B57" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M13 2L3 14h9l-1 8 10-12h-9z"/>
+          </svg>
+        </div>
+
+        <div class="title">MISI</div>
+      </div>
+
+      <div class="misi-list">
+
+        <div class="misi-item">
+          <div class="number-box">1</div>
+          <div class="misi-text">
+            Meningkatkan kualitas pelayanan laboratorium yang dapat dipercaya.
+          </div>
+        </div>
+
+        <div class="misi-item">
+          <div class="number-box">2</div>
+          <div class="misi-text">
+            Mendukung program kesehatan masyarakat melalui pemeriksaan laboratorium dan analisis data yang akurat.
+          </div>
+        </div>
+
+        <div class="misi-item">
+          <div class="number-box">3</div>
+          <div class="misi-text">
+            Meningkatkan kesadaran masyarakat tentang pentingnya pemeriksaan laboratorium.
+          </div>
+        </div>
+
+        <div class="misi-item">
+          <div class="number-box">4</div>
+          <div class="misi-text">
+            Meningkatkan kompetensi tenaga kesehatan melalui pelatihan pemeriksaan laboratorium.
+          </div>
+        </div>
+
+        <div class="misi-item">
+          <div class="number-box">5</div>
+          <div class="misi-text">
+            Meningkatkan kerja sama dengan instansi terkait dalam rangka peningkatan pelayanan kesehatan.
+          </div>
+        </div>
+
+        <div class="misi-item">
+          <div class="number-box">6</div>
+          <div class="misi-text">
+            Meningkatkan keselamatan dan keamanan melalui pengawasan dan pengendalian yang ketat.
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
